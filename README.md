@@ -1,6 +1,6 @@
 # Orfeas Voutsaridis
 
-**Senior Full-stack Engineer & Tech Lead** · Angular · TypeScript · NestJS · PostgreSQL
+**Senior Full-Stack TypeScript Engineer & Team Lead** · Angular · TypeScript · NestJS · PostgreSQL
 Based in Chalkida / Athens, Greece · Open to Senior / Lead roles (remote EU or Athens hybrid)
 
 I build and lead product teams shipping Angular + NestJS systems, and I care about the part after the code is written: reviewability, boundaries, and decisions that survive a team growing fast. Lately that includes working with AI agents without letting PRs turn into unreadable walls of diff.
@@ -16,6 +16,7 @@ I build and lead product teams shipping Angular + NestJS systems, and I care abo
 
 | Repo | What it shows |
 | --- | --- |
+| [review-ledger](https://github.com/erevos-13/review-ledger) | CLI + MCP server that measures how much of a repo's merged PR flow a human actually reviewed, with policy flags for a CI gate |
 | [robust-design-system-demo](https://github.com/erevos-13/robust-design-system-demo) | pnpm monorepo, shared TypeScript types + Zod schemas across React and Express |
 | [nestjs-task-management](https://github.com/erevos-13/nestjs-task-management) | NestJS API with JWT/Passport auth, TypeORM + PostgreSQL, validation, unit and e2e tests |
 | [chat-api](https://github.com/erevos-13/chat-api) | Real-time backend with Express, Socket.IO, Prisma |
