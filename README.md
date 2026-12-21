@@ -31,4 +31,4 @@ I build and lead product teams shipping Angular + NestJS systems, and I care abo
 ## Contact
 
 - LinkedIn: [orfeas-voutsaridis](https://www.linkedin.com/in/orfeas-voutsaridis/)
-- Email: Orfeasvou13@hotmail.com
+- Email: [orfeas@voutsaridiso.com](mailto:orfeas@voutsaridiso.com)
