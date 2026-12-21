@@ -7,9 +7,10 @@ I build and lead product teams shipping Angular + NestJS systems, and I care abo
 
 ## What I write and publish
 
-- **Tech That Sticks** — newsletter on engineering ideas that stick: [voutsaridiso.com](https://voutsaridiso.com)
+- **Tech That Sticks** — newsletter on building and judging AI-assisted engineering: [subscribe](https://voutsaridiso.com/newsletter) · [RSS feed](https://voutsaridiso.com/feed.xml)
+- New here? [Start here](https://voutsaridiso.com/start-here): the best posts, grouped by topic
 - **Thinking Coding** — YouTube channel: https://youtube.com/@thinking-coding
-- Articles and projects: [voutsaridiso.com](https://voutsaridiso.com)
+- All articles: [voutsaridiso.com/blog](https://voutsaridiso.com/blog) · Projects: [voutsaridiso.com](https://voutsaridiso.com)
 
 ## Where to look in my repos
 
